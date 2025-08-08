@@ -1,7 +1,7 @@
 import axios from 'axios';
 import { VendorApplication } from '../types/VendorApplication';
 
-const API_BASE_URL = process.env.REACT_APP_API_URL || 'http://localhost:8000'; // Adjust this to your FastAPI server URL
+const API_BASE_URL = process.env.REACT_APP_API_URL || 'https://hundryhog-181825933278.us-west1.run.app'; // Your deployed FastAPI backend
 
 export const searchVendorsByName = async (
   name: string, 
